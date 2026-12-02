@@ -15,6 +15,10 @@
         underline = true,
         severity_sort = true,
       })
+
+      if vim.env.SSH_TTY or vim.env.SSH_CONNECTION then
+        vim.g.clipboard = "osc52"
+      end
     '';
     extraConfigLua = ''
       vim.opt.incsearch = true
