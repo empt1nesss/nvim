@@ -1,3 +1,4 @@
+{ lib, ... }:
 {
   extraConfigLuaPre = ''
     -- Disable the legacy directory explorer
@@ -74,6 +75,21 @@
       };
     };
   };
+
+  plugins.neo-tree.settings.window.mappings."y" =
+    lib.nixvim.mkRaw ''
+      function(state)
+        local node = state.tree:get_node()
+        if not node then
+          return
+        end
+
+        local path = vim.fn.fnamemodify(node:get_id(), ":p")
+        vim.fn.setreg("+", path)
+
+        vim.notify("Copied: " .. path)
+      end
+    '';
 
   keymaps = [
     {
