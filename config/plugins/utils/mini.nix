@@ -18,6 +18,7 @@
     {
       event = "FileType";
       pattern = [
+        "codex"
         "dashboard"
         "snacks_dashboard"
         "neo-tree"

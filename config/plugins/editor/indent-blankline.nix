@@ -3,6 +3,7 @@
     indent-blankline = {
       enable = true;
       settings.exclude.filetypes = [
+        "codex"
         "dashboard"
         "snacks_dashboard"
         "neo-tree"
