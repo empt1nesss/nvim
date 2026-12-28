@@ -99,14 +99,18 @@
           }
         ];
         lualine_y = [
+          "selectioncount"
+          {
+            __unkeyed-1 = "location";
+          }
           {
             __unkeyed-1 = "progress";
           }
         ];
         lualine_z = [
-          "selectioncount"
           {
-            __unkeyed-1 = "location";
+            __unkeyed-1 = "datetime";
+            style = "%H:%M";
           }
         ];
       };
