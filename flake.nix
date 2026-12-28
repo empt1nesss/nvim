@@ -67,7 +67,15 @@
           nixvimLib = nixvim.lib.${system};
           nixvim' = nixvim.legacyPackages.${system};
           nixvimModule = {
-            inherit pkgs;
+            pkgs = import nixpkgs {
+              inherit system;
+              config.allowUnfreePredicate = pkg:
+                builtins.elem (nixpkgs.lib.getName pkg) [
+                  "vimplugin-codex.nvim"
+                  "codex.nvim"
+                  "codex"
+                ];
+            };
             module = {
               imports = [ ./config ];
               package = inputs.neovim-nightly.packages.${system}.default;

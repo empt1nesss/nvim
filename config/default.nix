@@ -29,6 +29,7 @@ _: {
     ./plugins/editor/navic.nix
     ./plugins/editor/sudo.nix
     ./plugins/editor/remote-sshfs.nix
+    ./plugins/editor/codex.nix
 
     # UI plugins
     ./plugins/ui/bufferline.nix
