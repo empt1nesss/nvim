@@ -55,14 +55,6 @@
     }
     {
       mode = "n";
-      key = "<leader>gb";
-      action = "<cmd>Gitsigns blame_line<cr>";
-      options = {
-        desc = "Blame Git line";
-      };
-    }
-    {
-      mode = "n";
       key = "<leader>gW";
       action = "<cmd>Gitsigns toggle_word_diff<cr>";
       options = {

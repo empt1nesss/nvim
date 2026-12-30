@@ -44,7 +44,8 @@
       # Git
       (snack "<leader>gl" "git_log" "Git Log")
       (snack "<leader>gs" "git_status" "Git Status")
-      (snack "<leader>gb" "git_branches" "Git Branches")
+      (snack "<leader>gb" "git_log_line" "Git Blame Line")
+      (snack "<leader>gB" "git_branches" "Git Branches")
       (snack "<leader>gf" "git_log_file" "File Git History")
       (snack "<leader>gL" "git_log_line" "Line Git History")
 
